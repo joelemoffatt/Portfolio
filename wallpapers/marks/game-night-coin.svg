@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Game night coin. Two halves of a flat gold coin with a crown. -->
+  <defs>
+    <clipPath id="right"><rect x="256" y="0" width="256" height="512"/></clipPath>
+    <polygon id="crown" points="152,206 212,230 256,186 300,230 360,206 344,326 168,326" stroke-width="16" stroke-linejoin="round"/>
+  </defs>
+  <!-- left (lit) half -->
+  <circle cx="256" cy="256" r="256" fill="#fff16b"/>
+  <circle cx="256" cy="256" r="195" fill="#ffd400"/>
+  <use href="#crown" fill="#fff16b" stroke="#fff16b"/>
+  <!-- right (shaded) half -->
+  <g clip-path="url(#right)">
+    <circle cx="256" cy="256" r="256" fill="#ffd400"/>
+    <circle cx="256" cy="256" r="195" fill="#ff9f00"/>
+    <use href="#crown" fill="#ffd400" stroke="#ffd400"/>
+  </g>
+</svg>
